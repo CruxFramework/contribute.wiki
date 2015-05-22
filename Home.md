@@ -12,8 +12,6 @@ Before start contributing to Crux repository, you need to perform some steps:
 
 To do this, just go to <https://github.com/join> and following the process on this screen.
 
-**3. Fork the crux repository to your personal github space**
+**3. Fork the crux repository to your personal github space and then clone it**
 
-To do this, just go to the crux repository page on github and choose **Fork**. 
-
-For example, to contribute to crux framework core repository, just go to <https://github.com/CruxFramework/crux> and fork it.
+Follow [[this guide|Cloning-Crux-Repositories]] to see how to fork a crux repository and then clone it to your computer
