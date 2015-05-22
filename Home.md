@@ -15,3 +15,9 @@ To do this, just go to <https://github.com/join> and following the process on th
 **3. Fork the crux repository to your personal github space and then clone it**
 
 Follow [[this guide|Cloning-Crux-Repositories]] to see how to fork a crux repository and then clone it to your computer
+
+**4. After change the code, commit it to your github repository**
+
+Please, read [[this guide|Commit-Comments]] about comments on code commits
+
+**5. Create a Pull Request to submit your code to Crux repository**
