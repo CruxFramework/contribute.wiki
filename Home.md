@@ -10,7 +10,7 @@ Before start contributing to Crux repository, you need to perform some steps:
 
 **2. Create a GitHub account if you don't have one yet**
 
-To do this, just go to <https://github.com/join> and following the process on this screen.
+To do this, just go to <https://github.com/join> and follow the process on this screen.
 
 **3. Fork the crux repository to your personal github space and then clone it**
 
