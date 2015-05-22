@@ -16,4 +16,4 @@ To do this, just go to <https://github.com/join> and following the process on th
 
 To do this, just go to the crux repository page on github and choose **Fork**. 
 
-For example, to contribute to crux framework core repository, just go to <https://github.com/CruxFramework/crux>.
+For example, to contribute to crux framework core repository, just go to <https://github.com/CruxFramework/crux> and fork it.
