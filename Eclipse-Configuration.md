@@ -6,9 +6,16 @@ Download an empty Eclipse installation from [Eclipse site](https://www.eclipse.o
 
 **2. Configuring Workspace**
 
-Import the Crux default workspace configurations. To do this, you can import the following files into your
+Import the Crux default workspace configurations. You can do this in two ways. You can choose one of them:
+
+**2.1 Importing the code style files**
+
+Import the following files into your
 
 _Preferences -> Java -> Code Style_ section in your Eclipse.
 
 * [triggolabs-code-templates.xml](https://github.com/CruxFramework/contribute/blob/master/eclipse/triggolabs-code-templates.xml)
 * [triggolabs-code-formatter.xml](https://github.com/CruxFramework/contribute/blob/master/eclipse/triggolabs-code-formatter.xml)
+
+**2.2 Importing the workspace preferences file**
+
