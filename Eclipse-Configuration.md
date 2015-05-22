@@ -19,3 +19,11 @@ _Preferences -> Java -> Code Style_ section in your Eclipse.
 
 **2.2 Importing the workspace preferences file**
 
+If you are using Eclipse Luna, you can replace the previous step by this single step. Select on Eclipse Menu the option
+
+_File -> import... -> Preferences_.
+
+Then choose the file 
+* [workspace-eclipse-luna.epf](https://github.com/CruxFramework/contribute/blob/master/eclipse/workspace-eclipse-luna.epf)
+
+Check the checkbox **Java Code Style Preferences** and click Finish
