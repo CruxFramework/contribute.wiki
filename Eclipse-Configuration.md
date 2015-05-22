@@ -17,6 +17,11 @@ _Preferences -> Java -> Code Style_ section in your Eclipse.
 * [triggolabs-code-templates.xml](https://github.com/CruxFramework/contribute/blob/master/eclipse/triggolabs-code-templates.xml)
 * [triggolabs-code-formatter.xml](https://github.com/CruxFramework/contribute/blob/master/eclipse/triggolabs-code-formatter.xml)
 
+![code-templates](https://raw.githubusercontent.com/CruxFramework/contribute/master/eclipse/img/Code-templates.png)
+
+![code-formatter](https://raw.githubusercontent.com/CruxFramework/contribute/master/eclipse/img/Formatter.png)
+
+
 **2.2 Importing the workspace preferences file**
 
 If you are using Eclipse Luna, you can replace the previous step by this single step. Select on Eclipse Menu the option
