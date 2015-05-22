@@ -31,4 +31,9 @@ _File -> import... -> Preferences_.
 Then choose the file 
 * [workspace-eclipse-luna.epf](https://github.com/CruxFramework/contribute/blob/master/eclipse/workspace-eclipse-luna.epf)
 
+![preferences](https://raw.githubusercontent.com/CruxFramework/contribute/master/eclipse/img/preferences.png)
+
 Check the checkbox **Java Code Style Preferences** and click Finish
+
+![import-workspace](https://raw.githubusercontent.com/CruxFramework/contribute/master/eclipse/img/import-workspace.png)
+
