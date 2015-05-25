@@ -2,7 +2,7 @@ Welcome to the Crux contributor guide!
 
 Thanks for your interest in contribute to Crux code.
 
-Before start contributing to Crux repository, you need to perform some steps:
+Before start contributing to Crux repository, you need to:
 
 **1. Configure your IDE to follow our code conventions**
 * Follow [[this guide|Eclipse-Configuration]] if you are using Eclipse IDE
