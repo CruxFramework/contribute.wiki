@@ -4,6 +4,6 @@ After commit all the changes you want to send to Crux repository on your persona
 
 ![personal-repo](https://raw.githubusercontent.com/CruxFramework/contribute/master/eclipse/img/personal-repo.png)
 
-Then choose _Create Pull Request_ 
+Then choose New Pull Request_ 
 
 ![new-pull-request](https://raw.githubusercontent.com/CruxFramework/contribute/master/eclipse/img/new-pull-request.png)
