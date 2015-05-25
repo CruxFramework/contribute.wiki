@@ -6,6 +6,7 @@ Before start contributing to Crux repository, you need to:
 
 **1. Accept our terms and conditions to became a Crux contributor**
 * Read [[here|Terms-For-Contributtors]] our contributors agreement.
+
 **2. Configure your IDE to follow our code conventions**
 * Follow [[this guide|Eclipse-Configuration]] if you are using Eclipse IDE.
 * TODO - Help Wanted to document the process for other IDEs.
