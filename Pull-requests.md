@@ -8,7 +8,9 @@ Then choose New Pull Request_
 
 ![new-pull-request](https://raw.githubusercontent.com/CruxFramework/contribute/master/eclipse/img/new-pull-request.png)
 
-If you have changes to send, they will be listed now, with a _Create Pull Request_ button enabled for you
+If you have changes to send, they will be listed now, with a _Create Pull Request_ button enabled for you.
 
 ![create-pull-request](https://raw.githubusercontent.com/CruxFramework/contribute/master/eclipse/img/create-pull-request.png)
+
+Now you need to provide a description for your changes and point the issues you are fixing, following the comments conventions described [[here|comments]]
  
