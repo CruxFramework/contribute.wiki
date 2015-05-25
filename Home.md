@@ -1,6 +1,6 @@
 Welcome to the Crux contributor guide!
 
-Thanks for the interest in contribute to Crux code.
+Thanks for your interest in contribute to Crux code.
 
 Before start contributing to Crux repository, you need to perform some steps:
 
