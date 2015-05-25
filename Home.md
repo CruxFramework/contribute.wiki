@@ -21,3 +21,5 @@ Follow [[this guide|Cloning-Crux-Repositories]] to see how to fork a crux reposi
 Please, read [[this guide|Commit-Comments]] about comments on code commits
 
 **5. Create a Pull Request to submit your code to Crux repository**
+
+Please, read [[this guide|Pull-requests]] about Pull Requests to the repository
