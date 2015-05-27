@@ -12,7 +12,7 @@ If you have changes to send, they will be listed now, with a _Create Pull Reques
 
 ![create-pull-request](https://raw.githubusercontent.com/CruxFramework/contribute/master/eclipse/img/create-pull-request.png)
 
-Now you need to provide a description for your changes and point the issues you are fixing, following the comments conventions described [[Commit-Comments|comments]].
+Now you need to provide a description for your changes and point the issues you are fixing, following the comments conventions described [[here|Commit-Comments]].
 
 
  
