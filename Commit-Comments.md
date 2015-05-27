@@ -1,6 +1,6 @@
 All Commits must contain a reference to the issue being worked. The comment should begin with:
 
-__Issue #< issueid >.__
+__Issue #< issueId >.__
 
 Then, you can add more information about the correction performed.
 
