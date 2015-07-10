@@ -1,6 +1,6 @@
 You and the cruxframework.org hereby accept and agree to the following terms and conditions:
 
-1. Your "Contributions" means all of your past, present and future contributions of object code, source code and documentation to Crux Framework, however submitted to Crux Framework, excluding any submissions that are conspicuously marked or otherwise designated in writing by You as "Not a Contribution."
+1. Your "Contributions" means all of your past, present and future contributions of object code, source code and documentation to Crux Framework, however submitted to Crux Framework.
 
 2. You hereby grant to the cruxframework.org a non-exclusive, irrevocable, worldwide, no-charge, transferable copyright license to use, execute, prepare derivative works of, and distribute (internally and externally, in object code and, if included in your Contributions, source code form) your Contributions. Except for the rights granted to the cruxframework.org in this paragraph, You reserve all right, title and interest in and to your Contributions.
 
