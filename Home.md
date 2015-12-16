@@ -4,7 +4,7 @@ Thanks for your interest in contribute to Crux code.
 
 Crux is an open source project and you are very welcome to contribute to it. Before start committing code to repository, check the project issue list to see what kind of help the project needs. Join our developers group list to discuss with other Crux developers the features roadmap and implementation details. 
 
-Every pull request to Crux repository is then reviewed by the project members. Accepted requests is merged to Crux repository.
+Every pull request to Crux repository is then reviewed by the project members. Accepted requests are merged to Crux repository.
 
 When you send a contribution to our repository, you are accepting our terms and conditions, described below.
 
