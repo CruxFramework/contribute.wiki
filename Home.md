@@ -15,7 +15,7 @@ Thanks again for your interest and have a happy coding!
 Before start contributing to Crux repository, you need to:
 
 **1. Accept our terms and conditions to became a Crux contributor**
-* Read [[here|Terms-For-Contributtors]] our contributors license agreement.
+* Read [[here|Terms-For-Contributors]] our contributors license agreement.
 
 **2. Configure your IDE to follow our code conventions**
 * Follow [[this guide|Eclipse-Configuration]] if you are using Eclipse IDE.
